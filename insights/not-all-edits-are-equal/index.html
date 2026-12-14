@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="What edit distance measures, what it cannot show, and what a review can leave behind">
+  <title>Not All Edits Are Equal — Eduardo Rabelo de Moraes</title>
+  <link rel="canonical" href="https://eduardorabelodemoraes.com.br/insights/not-all-edits-are-equal/">
+  <link rel="alternate" hreflang="en-GB" href="https://eduardorabelodemoraes.com.br/insights/not-all-edits-are-equal/">
+  <link rel="alternate" hreflang="pt-BR" href="https://eduardorabelodemoraes.com.br/pt-br/insights/nem-toda-edicao-tem-o-mesmo-peso/">
+  <link rel="alternate" hreflang="x-default" href="https://eduardorabelodemoraes.com.br/insights/not-all-edits-are-equal/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Eduardo Rabelo de Moraes">
+  <meta property="og:title" content="Not All Edits Are Equal">
+  <meta property="og:description" content="What edit distance measures, what it cannot show, and what a review can leave behind">
+  <meta property="og:url" content="https://eduardorabelodemoraes.com.br/insights/not-all-edits-are-equal/">
+  <meta property="og:image" content="https://eduardorabelodemoraes.com.br/assets/insights/not-all-edits-iceberg-en-1200x630.jpg">
+  <meta property="og:image:secure_url" content="https://eduardorabelodemoraes.com.br/assets/insights/not-all-edits-iceberg-en-1200x630.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Two matching ivory folios, one closed and the other slightly open to reveal blue and gold pages.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Not All Edits Are Equal">
+  <meta name="twitter:description" content="What edit distance measures, what it cannot show, and what a review can leave behind">
+  <meta name="twitter:image" content="https://eduardorabelodemoraes.com.br/assets/insights/not-all-edits-iceberg-en-1200x630.jpg">
+  <meta name="twitter:image:alt" content="Two matching ivory folios, one closed and the other slightly open to reveal blue and gold pages.">
+  <meta property="og:locale" content="en_GB">
+  <meta property="article:published_time" content="2026-12-15">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/insights.css">
+  <link rel="stylesheet" href="/insights/edit-distance.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Not All Edits Are Equal", "description": "What edit distance measures, what it cannot show, and what a review can leave behind", "datePublished": "2026-12-15", "inLanguage": "en-GB", "author": {"@type": "Person", "name": "Eduardo Rabelo de Moraes", "url": "https://eduardorabelodemoraes.com.br/"}, "mainEntityOfPage": "https://eduardorabelodemoraes.com.br/insights/not-all-edits-are-equal/"}</script>
+</head>
+<body class="insights-page article-page edits-insight">
+  <header class="site-header">
+    <div class="site-header__inner page-shell">
+      <a class="site-brand" href="/">
+        <span class="site-brand__line">Eduardo Rabelo</span>
+        <span class="site-brand__line">de Moraes</span>
+      </a>
+      <div class="site-header__controls">
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <ul class="primary-nav__list">
+            <li><a href="/">Home</a></li>
+            <li><a href="/#expertise">Expertise</a></li>
+            <li><a href="/insights/" aria-current="page">Insights</a></li>
+            <li><a href="/#about">About</a></li>
+            <li><a href="/#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <nav class="language-switcher" aria-label="Language">
+          <span aria-current="true">EN</span>
+          <a href="/pt-br/insights/nem-toda-edicao-tem-o-mesmo-peso/" lang="pt-BR" hreflang="pt-BR">PT</a>
+        </nav>
+        <details class="mobile-nav">
+          <summary>Menu</summary>
+          <nav class="mobile-nav__panel" aria-label="Mobile navigation">
+            <ul class="mobile-nav__list">
+              <li><a href="/">Home</a></li>
+              <li><a href="/#expertise">Expertise</a></li>
+              <li><a href="/insights/" aria-current="page">Insights</a></li>
+              <li><a href="/#about">About</a></li>
+              <li><a href="/#contact">Contact</a></li>
+            </ul>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <article>
+      <header class="article-hero">
+        <div class="article-hero__shell page-shell">
+          <div class="article-hero__inner">
+            <div>
+              <a class="article-back" href="/insights/">← All insights</a>
+              <p class="article-kicker">TRANSLATION · AI · PROFESSIONAL JUDGEMENT</p>
+              <h1>Not All Edits Are Equal</h1>
+              <p class="article-deck">What edit distance measures, what it cannot show, and what a review can leave behind</p>
+              <p class="article-meta">By Eduardo Rabelo de Moraes · <time datetime="2026-12-15">15 December 2026</time> · 8 min read</p>
+            </div>
+            <figure class="article-cover">
+              <img src="/assets/insights/not-all-edits-iceberg-en-1200x630.jpg" alt="Two matching ivory folios, one closed and the other slightly open to reveal blue and gold pages." width="1200" height="630" fetchpriority="high">
+            </figure>
+          </div>
+        </div>
+      </header>
+      <div class="article-body">
+        <div class="article-body__shell page-shell">
+          <div class="article-body__inner">
+            <aside class="article-aside" aria-label="Article information">
+              <p><a href="/pt-br/insights/nem-toda-edicao-tem-o-mesmo-peso/" lang="pt-BR" hreflang="pt-BR">Leia em português →</a></p>
+              <p><a href="#sources">Sources and references ↓</a></p>
+            </aside>
+            <div class="article-copy">
+              <p>The wxrks <em>Edit Distance Report</em> draws on 27 million segment-level measurements. In its 2026 comparison, average edit distance was 8.1% for context-sensitive translation suggestions and 15.5% for conventional neural machine translation. [<a href="#ref-1">1</a>]</p>
+              <blockquote><p>The difference is worth taking seriously. So is the question of what it allows us to conclude.</p></blockquote>
+              <p>For the person choosing how a localisation team produces its first drafts, the result makes a case for looking more closely at suggestions that draw on context. For the person setting a post-editing rate, it raises a different question: does less textual change translate into less work? For the person approving a translated agreement, the question changes again: does the wording preserve what the agreement requires?</p>
+              <p>All three can look at the same figure. Each needs evidence for a different decision.</p>
+              <blockquote><p>Edit distance measures textual change.<br>
+                What it can justify depends on the decision we ask it to support.</p></blockquote>
+              <p>Machine translation can provide a first draft, and edit distance helps measure how much that draft changed. The translator oversees the use of these tools, decides which wording preserves the meaning of the source and raises questions that require clarification from the client.</p>
+              <p>The translator, project manager or buyer may be responsible for signing off on delivery. Whoever holds that responsibility must be able to approve the translation, send it back for correction or escalate an unresolved issue on the evidence available.</p>
+              <h2>What 27 million measurements tell us</h2>
+              <p>Edit distance describes how far one version of a text is from another, using a defined set of operations. In the workflow studied by wxrks, it describes how much a starting text changed before confirmation. The starting text could come from a translation memory, a context-sensitive suggestion, a conventional neural machine translation system or a human translator. Those origins matter when interpreting the results. [<a href="#ref-1">1</a>]</p>
+              <p>The 27 million figure covers anonymised segment-level measurements collected on the platform between August 2024 and September 2026. The comparison between 8.1% and 15.5% comes from a narrower 2026 subset with origin recorded. In that comparison, the context-sensitive suggestions underwent less textual change. A team interested in reducing intervention on first drafts has a useful result to investigate in its own workflow. [<a href="#ref-1">1</a>]</p>
+              <figure class="edits-figures">
+              <p class="edits-number">27 million</p>
+              <p>Anonymised segment-level measurements</p>
+              <dl><div><dt>Context-sensitive suggestions</dt><dd>8.1%</dd></div><div><dt>Conventional neural machine translation</dt><dd>15.5%</dd></div></dl>
+              <figcaption>2026 subset with origin recorded · mean edit distance</figcaption>
+            </figure>
+              <p>The researchers analysed anonymised workflow measurements and reported aggregate results. They had no access to the source or target texts. Customers chose their own mix of work. The size of the dataset gives the results operational interest, while the study design determines the conclusions we can draw. Establishing whether the translations were better would require evidence about the translations themselves. [<a href="#ref-1">1</a>, §14]</p>
+              <h2>One edit can change what a clause requires</h2>
+              <p>Consider a hypothetical provision: “The tenant may terminate the agreement.”</p>
+              <p>An incorrect rendering in Brazilian Portuguese would be <em>O locatário deverá rescindir o contrato</em>. Replacing <em>deverá</em> with <em>poderá</em> is a single-word edit. With <em>deverá</em>, the translated clause tells the tenant they must terminate the agreement. With <em>poderá</em>, it leaves that choice to the tenant.</p>
+              <p>The translator first has to recognise the choice the source clause gives the tenant. The substitution is the part of that reasoning visible in the final text.</p>
+              <blockquote><p>The edit is small.<br>
+                The instruction to the reader changes.</p></blockquote>
+              <p>Quality evaluation already gives us ways to describe that difference. The public scope of ISO 5060:2024 sets out an analytical approach to evaluating translation output using error types and penalty points. Multidimensional Quality Metrics, or MQM, distinguishes the type of an error from its severity in light of the intended use. [<a href="#ref-2">2</a>, <a href="#ref-3">3</a>]</p>
+              <p>A single substitution can carry a different consequence from a series of stylistic edits, and a stylistic choice can itself matter when the text has a specific audience or function. The relevant question is what the wording does in context.</p>
+              <h2>The same zero</h2>
+              <p>The wxrks report also found that <strong>84 out of 100 context-sensitive suggestions were confirmed without an edit</strong>. Across the whole corpus, the zero-edit share was <strong>51.6%</strong>. Those figures describe different groups. Both show how often the wording stayed intact in the workflows observed. [<a href="#ref-1">1</a>, §§2–3 and 5]</p>
+              <p>Now consider another hypothetical agreement. Two reviewers encounter <em>prior written consent</em>, rendered as <em>consentimento prévio e por escrito</em>. One reads the sentence, finds it plausible and moves on. The other checks the definitions, identifies who must consent and follows a cross-reference thirty pages further to see whether the same requirement is preserved. The wording holds. Both return it unchanged.</p>
+              <p>The two edit logs are identical. They would show the same zero if nobody had looked beyond the sentence.</p>
+              <p>Where edit distance informs remuneration or acceptance, that distinction has a practical consequence.</p>
+              <blockquote><p>The reviewer who changes nothing can look like the reviewer who did nothing.</p></blockquote>
+              <h2>Where an edit starts to cost money</h2>
+              <p>Lena Marg, a machine translation and post-editing specialist then at Welocalize, reported strong correlations between edit distance and productivity in tests across several language pairs and domains. She also distinguished the metric from direct measures of time and cognitive effort. Her results make a case for testing whether edit distance can help estimate productivity in a particular workflow. [<a href="#ref-4">4</a>]</p>
+              <p>As part of her doctoral research at the University of Manchester, Silvia Terribile examined about <strong>90 million words</strong>, handled by <strong>879 linguists</strong> across <strong>11 language pairs</strong> over <strong>two and a half years</strong> at one language service provider.</p>
+              <p>In her data, the correlation between post-editing speed and edit distance was moderate when the metric counted only edits to machine translation output. It was weak when the metric also counted corrections to translation-memory matches and repetitions. She concluded that edit distance was unsuitable as a productivity proxy in the setting she studied. She also noted its use by some providers in determining remuneration. [<a href="#ref-5">5</a>]</p>
+              <p>For a manager estimating capacity, the implication is practical. Compare edit distance with time spent on the kind of work you intend to assign. Check which interventions the metric counts and which activities the timing data capture. An estimate calibrated on one mix of languages, text types and draft sources may behave differently on another.</p>
+              <p>Setting a rate raises a further question: <strong>what work is the client buying?</strong> A brief that requires checking source definitions, tracing cross-references and escalating ambiguities includes tasks that may leave the wording unchanged.</p>
+              <blockquote><p>Even a useful predictor of average speed would leave the parties to decide how that work is recognised in the price.</p></blockquote>
+              <p>The pricing model also signals to providers which improvements are worth making.</p>
+              <p>In his LinkedIn article <em>Both Sides of the Table</em>, Fabiano Cid, Chief Solutions Officer at Powerling, reports an observation from Carola Hahn-Auer, who leads language excellence and strategy at ZEISS Medical Technology. Under volume-based pricing, a provider who improves terminology and increases reuse may reduce its own billable volume on future assignments. [<a href="#ref-9">9</a>]</p>
+              <p>A reviewer who checks a consequential clause may leave the wording untouched. Better terminology gives the client a reusable asset. Checking the clause gives the client a better basis for accepting the translation.</p>
+              <p>A pricing model built around volume or edits can overlook either contribution. Before agreeing a rate, both sides should decide which of those contributions they want the assignment to include.</p>
+              <h2>When a signal starts doing the deciding</h2>
+              <p>Imagine a dashboard marks unchanged segments green. A project manager sees the flag beside the consent clause and omits a check they would ordinarily have requested. The dashboard has correctly identified an unchanged segment. The manager has used that signal to answer a question about the adequacy of the review.</p>
+              <p>This is where <em>automation bias</em> belongs in the discussion. Research on automated decision aids gives us a way to examine whether an automated cue leads someone to overlook relevant information or skip a check.</p>
+              <p>In the example, the cue may have displaced a check. A deadline or a contractual rule could also explain the same choice. The wxrks study does not establish that automation bias occurred on its platform. The example concerns what can happen when a correct measurement is given the authority to settle a different question. [<a href="#ref-1">1</a>, <a href="#ref-6">6</a>]</p>
+              <blockquote><p>The zero is a fact.<br>
+                What it means is an interpretation.<br>
+                Whether it is enough is a decision.</p></blockquote>
+              <h2>From measurement to decision</h2>
+              <p>My proposal is to begin with the conclusion the evidence will be asked to support. Then ask what was measured, how the result should be interpreted, whether it bears on that conclusion, and what else is needed before acting. The same figure can survive that test for one purpose and fall short for another.</p>
+              <table class="edits-table" role="table"><caption>Evidence for three decisions</caption><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Decision</th><th role="columnheader" scope="col">What edit distance contributes</th><th role="columnheader" scope="col">What would make the decision better founded</th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><span class="edits-cell-label" aria-hidden="true">Decision</span><strong>Choose a system or draft source</strong></td><td role="cell"><span class="edits-cell-label" aria-hidden="true">What edit distance contributes</span>The amount of textual change observed in a specified workflow.</td><td role="cell"><span class="edits-cell-label" aria-hidden="true">What would make the decision better founded</span>Comparable tasks and conditions. If the aim is better translation quality, evaluate the output independently and examine the errors that matter for its use.</td></tr><tr role="row"><td role="cell"><span class="edits-cell-label" aria-hidden="true">Decision</span><strong>Estimate or remunerate the work</strong></td><td role="cell"><span class="edits-cell-label" aria-hidden="true">What edit distance contributes</span>A measure of textual intervention and a possible predictor to test locally.</td><td role="cell"><span class="edits-cell-label" aria-hidden="true">What would make the decision better founded</span>Compare it with time on similar jobs. Agree which activities the assignment covers, including contextual checks and queries that may produce no edits.</td></tr><tr role="row"><td role="cell"><span class="edits-cell-label" aria-hidden="true">Decision</span><strong>Approve a translation for use</strong></td><td role="cell"><span class="edits-cell-label" aria-hidden="true">What edit distance contributes</span>A record of how much wording changed or stayed the same.</td><td role="cell"><span class="edits-cell-label" aria-hidden="true">What would make the decision better founded</span>Evidence that the text meets the requirements of its intended use, including targeted checks where an error could materially affect meaning or action.</td></tr></tbody></table>
+              <p>A short <strong>review receipt</strong> can help determine whether a translation is ready for use.</p>
+              <p>For a consequential provision, record <strong>what was checked, against what, and what decision followed</strong>. The record can be a comment in the document or an entry in the existing review record.</p>
+              <p>Consider again the clause requiring prior written consent. Here is how a <strong>review receipt</strong> could record two possible outcomes.</p>
+              <table class="edits-table" role="table"><caption>Two possible review outcomes</caption><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">What was checked</th><th role="columnheader" scope="col">Against what</th><th role="columnheader" scope="col">Decision</th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><span class="edits-cell-label" aria-hidden="true">What was checked</span>Who must give consent, when it is required and whether it must be in writing.</td><td role="cell"><span class="edits-cell-label" aria-hidden="true">Against what</span>The definitions, the operative provision and the cross-referenced clause in the current source version.</td><td role="cell"><span class="edits-cell-label" aria-hidden="true">Decision</span><strong>Retained.</strong> The relevant clauses support the wording <em>consentimento prévio e por escrito</em>.</td></tr><tr role="row"><td role="cell"><span class="edits-cell-label" aria-hidden="true">What was checked</span>Whether the operative provision and the cross-reference identify the same party.</td><td role="cell"><span class="edits-cell-label" aria-hidden="true">Against what</span>Both clauses in the current source version. In this hypothetical variant, they appear to point to different parties.</td><td role="cell"><span class="edits-cell-label" aria-hidden="true">Decision</span><strong>Referred to the client.</strong> Asked which party must consent. Approval of the provision remains pending.</td></tr></tbody></table>
+              <p>A buyer can specify in the brief which checks the review should include, such as verifying a defined term across clauses or referring an ambiguity back to the client. A <strong>review receipt</strong> records what was checked and what decision followed. When the next project is scoped, the buyer and provider can use that record to agree which checks to commission again and account for them in the price.</p>
+              <p>Gabriel Fairman, founder and CEO of wxrks, has proposed recording how linguists act on flagged segments, including confirmations, changes and escalations. That work already identifies the value of capturing decisions. The application here is to tie the record to <strong>the evidence for a particular approval</strong>, including the reason for retaining wording when the reviewer raised the question independently. [<a href="#ref-7">7</a>, §7]</p>
+              <p>A receipt for every segment would add work and make consequential decisions harder to find. I would reserve it for checks another person may need to retrace: a defined term that governs several clauses, a number that determines a payment, or a negation that reverses an obligation.</p>
+              <p>“Terminology checked” is easy to enter and hard to verify. Clause identifiers and a source version give a colleague something they can check. A team can sample those records without monitoring every keystroke or minute of work.</p>
+              <blockquote><p lang="pt-BR"><em>O que não está nos autos não está no mundo.</em></p><p>(As far as the court is concerned, what is not in the case file does not exist.) [<a href="#ref-8">8</a>]</p></blockquote>
+              <p>The Brazilian procedural maxim offers a useful analogy about what a record allows the next person to establish. The second reviewer’s work happened. The edit log simply gives that person no way to see it.</p>
+              <p>Use edit distance to understand how much drafts change. Test its relationship with time before relying on it to estimate work. When approving a translation, look for evidence about what the text needs to preserve.</p>
+              <blockquote class="edits-closing"><p>Sometimes the most useful thing a review leaves behind is a correction.</p><p>Sometimes it is a short note explaining why the words stayed exactly as they were.</p></blockquote>
+              <section class="article-sources" id="sources" aria-labelledby="sources-title">
+                <h2 id="sources-title">Sources and references</h2>
+                <ol><li id="ref-1"><a href="https://wxrks.com/research/edit-distance-report">wxrks Research (2026). <em>The Edit Distance Report: Post-editing effort across 27 million translated segments, 2024–2026.</em> Working Paper WP-2026-01, §§1–3, 5, 14.</a></li><li id="ref-2"><a href="https://www.iso.org/standard/80701.html">International Organization for Standardization (2024). <em>ISO 5060:2024 — Translation services — Evaluation of translation output — General guidance.</em></a></li><li id="ref-3"><a href="https://www.themqm.org/mqm-pillars/the-mqm-scoring-models/">MQM Council. <em>The MQM Scoring Models</em>, §§2.2.2–2.2.3.</a></li><li id="ref-4"><a href="https://aclanthology.org/L16-1004/">Marg, L. (2016). <em>The Trials and Tribulations of Predicting Post-Editing Productivity.</em> Proceedings of LREC 2016.</a></li><li id="ref-5"><a href="https://doi.org/10.1075/ts.22044.ter">Terribile, S. (2024). <em>Is post-editing really faster than human translation?</em> Translation Spaces, 13(2), 171–199, §5.3.</a> · <a href="https://arxiv.org/pdf/2312.12660">Accepted manuscript</a></li><li id="ref-6"><a href="https://doi.org/10.1006/ijhc.1999.0252">Skitka, L. J., Mosier, K. L., &amp; Burdick, M. (1999). <em>Does automation bias decision-making?</em> International Journal of Human–Computer Studies, 51(5), 991–1006.</a></li><li id="ref-7"><a href="https://wxrks.com/research/when-the-edits-stop">Fairman, G. (2026). <em>When the edits stop, but the work is still there.</em> wxrks Research, WP-2026-03, §7.</a></li><li id="ref-8"><a href="https://portal.trt3.jus.br/internet/conheca-o-trt/comunicacao/noticias-juridicas/importadas-2015-2016/nj-especial-principio-da-conexao-liga-o-processo-ao-mundo-de-informacoes-virtuais-19-06-2015-08-40-acs">Tribunal Regional do Trabalho da 3ª Região (2015). <em>Princípio da conexão liga o processo ao mundo de informações virtuais.</em></a></li><li id="ref-9">Cid, F. (2026, 11 December). <a href="https://www.linkedin.com/pulse/both-sides-table-fabiano-cid-y3u1e"><em>Both Sides of the Table.</em></a> LinkedIn.</li></ol>
+              </section>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="site-footer__inner page-shell">
+      <p class="site-footer__name">Eduardo Rabelo de Moraes</p>
+      <p class="site-footer__language">English ⇄ Brazilian Portuguese</p>
+    </div>
+  </footer>
+</body>
+</html>
