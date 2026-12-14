@@ -1,0 +1,4 @@
+{
+  "buildCommand": "node tools/update-home-insights.mjs",
+  "outputDirectory": "."
+}
