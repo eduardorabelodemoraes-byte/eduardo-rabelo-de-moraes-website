@@ -8,8 +8,8 @@
 (() => {
   "use strict";
 
-  const ENTRY_SELECTOR = 'a.expertise__link[href="game-localization/"]';
-  const PREWARM_TRIGGER_SELECTOR = "#expertise";
+  const ENTRY_SELECTOR = 'a.expertise__link[href="game-localization/"], a.hero__area--portal';
+  const PREWARM_TRIGGER_SELECTOR = "#expertise, .hero__area--portal";
   // Resolve assets from this adapter's own location so the exact same
   // approved Crossing can be reused by localized routes one level deeper.
   const BASE = document.currentScript?.src
@@ -382,27 +382,27 @@
   }
 
   function armPrewarm() {
-    const link = document.querySelector(ENTRY_SELECTOR);
-    const target = document.querySelector(PREWARM_TRIGGER_SELECTOR);
+    const links = document.querySelectorAll(ENTRY_SELECTOR);
+    const targets = document.querySelectorAll(PREWARM_TRIGGER_SELECTOR);
     const warm = () => ensureEngineReady().catch((e) => log("prewarm failed", e.message));
     const prime = () => {
       warm();
       primeSnapshot().catch((e) => log("snapshot prime failed", e.message));
     };
 
-    if (link) {
+    links.forEach((link) => {
       link.addEventListener("pointerenter", prime, { once: true, passive: true });
       link.addEventListener("focus", prime, { once: true, passive: true });
       link.addEventListener("touchstart", prime, { once: true, passive: true });
-    }
-    if (target && "IntersectionObserver" in window) {
+    });
+    if (targets.length && "IntersectionObserver" in window) {
       const observer = new IntersectionObserver((entries) => {
         if (entries.some((entry) => entry.isIntersecting)) {
           observer.disconnect();
           warm();
         }
       }, { rootMargin: "120% 0px", threshold: 0 });
-      observer.observe(target);
+      targets.forEach((target) => observer.observe(target));
     } else if ("requestIdleCallback" in window) {
       requestIdleCallback(warm, { timeout: 1800 });
     } else {
