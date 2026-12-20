@@ -8,7 +8,7 @@
 (() => {
   "use strict";
 
-  const ENTRY_SELECTOR = 'a.expertise__link[href="game-localization/"], a.hero__area--portal';
+  const ENTRY_SELECTOR = 'a.expertise__link[href="game-localization/"]';
   const PREWARM_TRIGGER_SELECTOR = "#expertise";
   // Resolve assets from this adapter's own location so the exact same
   // approved Crossing can be reused by localized routes one level deeper.
@@ -382,7 +382,7 @@
   }
 
   function armPrewarm() {
-    const links = document.querySelectorAll(ENTRY_SELECTOR);
+    const link = document.querySelector(ENTRY_SELECTOR);
     const target = document.querySelector(PREWARM_TRIGGER_SELECTOR);
     const warm = () => ensureEngineReady().catch((e) => log("prewarm failed", e.message));
     const prime = () => {
@@ -390,11 +390,11 @@
       primeSnapshot().catch((e) => log("snapshot prime failed", e.message));
     };
 
-    links.forEach((link) => {
+    if (link) {
       link.addEventListener("pointerenter", prime, { once: true, passive: true });
       link.addEventListener("focus", prime, { once: true, passive: true });
       link.addEventListener("touchstart", prime, { once: true, passive: true });
-    });
+    }
     if (target && "IntersectionObserver" in window) {
       const observer = new IntersectionObserver((entries) => {
         if (entries.some((entry) => entry.isIntersecting)) {
