@@ -1,0 +1,60 @@
+.belonging-insight:not(.belonging-insight--illustrated) .article-hero__inner,
+.insights-feature-card--belonging {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.belonging-insight .article-copy > .belonging-pause {
+  margin: 2.5rem 0;
+  padding: 1.25rem 0 1.25rem clamp(1.25rem, 3vw, 2.25rem);
+  border-inline-start: 3px solid var(--color-blue);
+  color: var(--color-blue-deep);
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 2.4vw, 2rem);
+  line-height: 1.35;
+}
+
+.participation-table {
+  margin: 1.75rem 0 0.75rem;
+  overflow-x: auto;
+  border: 1px solid var(--color-rule);
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+.participation-table:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+.participation-table table {
+  width: 100%;
+  min-width: 36rem;
+  border-collapse: collapse;
+  font-size: 0.875em;
+  line-height: 1.5;
+}
+
+.participation-table th,
+.participation-table td {
+  padding: 0.85rem;
+  border-block-end: 1px solid var(--color-rule);
+  text-align: start;
+  vertical-align: top;
+}
+
+.participation-table thead {
+  background: var(--color-blue-deep);
+  color: var(--color-paper);
+}
+
+.participation-table tbody th {
+  color: var(--color-blue-deep);
+}
+
+.participation-table tbody tr:nth-child(even) {
+  background: var(--color-surface);
+}
+
+.participation-table tbody tr:last-child > * {
+  border-block-end: 0;
+}
