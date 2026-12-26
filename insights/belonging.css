@@ -1,0 +1,29 @@
+.belonging-insight .article-hero__inner,
+.insights-feature-card--belonging {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.participation-table {
+  margin: 1.5rem 0 0.75rem;
+  overflow-x: auto;
+}
+
+.participation-table:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.participation-table table {
+  width: 100%;
+  min-width: 36rem;
+  border-collapse: collapse;
+  font-size: 0.875em;
+}
+
+.participation-table th,
+.participation-table td {
+  padding: 0.65rem;
+  border: 1px solid currentColor;
+  text-align: start;
+  vertical-align: top;
+}
