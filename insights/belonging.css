@@ -1,4 +1,4 @@
-.belonging-insight .article-hero__inner,
+.belonging-insight:not(.belonging-insight--illustrated) .article-hero__inner,
 .insights-feature-card--belonging {
   grid-template-columns: minmax(0, 1fr);
 }
