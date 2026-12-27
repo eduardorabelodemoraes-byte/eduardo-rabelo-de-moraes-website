@@ -54,6 +54,7 @@
   text-transform: uppercase;
 }
 
+.insights-masthead__title,
 .insights-masthead h1,
 .article-hero h1 {
   margin: clamp(1.5rem, 3vw, 2.5rem) 0 0;
@@ -64,6 +65,7 @@
   text-wrap: balance;
 }
 
+.insights-masthead__title,
 .insights-masthead h1 {
   max-width: 11ch;
   font-size: clamp(3.3rem, 7.5vw, 7rem);
@@ -600,6 +602,7 @@
     padding-block: clamp(3.5rem, 14vw, 5.5rem);
   }
 
+  .insights-masthead__title,
   .insights-masthead h1,
   .article-hero h1 {
     font-size: clamp(2.8rem, 13vw, 4.5rem);
