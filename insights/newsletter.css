@@ -136,3 +136,27 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+.newsletter-brand {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(0.85rem, 2.5vw, 1.6rem);
+}
+
+.newsletter-brand__logo {
+  display: block;
+  width: clamp(3.5rem, 9vw, 6rem);
+  height: auto;
+}
+
+.newsletter-brand .article-deck,
+.newsletter-archive-feature__intro .newsletter-brand__copy > p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 38rem) {
+  .newsletter-brand {
+    align-items: start;
+  }
+}
