@@ -26,11 +26,22 @@
   margin-top: 2rem;
 }
 
+.insights-materials__content {
+  --editorial-column-gap: clamp(1rem, 3vw, 2rem);
+}
+
 .editorial-entrypoints {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(1rem, 3vw, 2rem);
+  gap: var(--editorial-column-gap);
   margin-block: 2rem;
+}
+
+@media (width > 48rem) {
+  .insights-materials__introduction {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--editorial-column-gap);
+  }
 }
 
 .editorial-entrypoints > div {
