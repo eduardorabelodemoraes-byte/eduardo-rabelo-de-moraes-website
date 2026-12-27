@@ -1,0 +1,37 @@
+.newsletter-page .newsletter-index-hero {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.newsletter-page .article-copy figure {
+  margin: 2.5rem 0;
+}
+
+.newsletter-page .article-copy figure img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.newsletter-page .article-copy figcaption {
+  margin-top: 0.75rem;
+  color: var(--color-muted);
+  font-family: var(--font-interface);
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+.newsletter-page .article-copy > .newsletter-original {
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--color-rule);
+}
+
+.newsletter-edition + .newsletter-edition {
+  margin-top: 2rem;
+}
+
+.newsletter-archive-link {
+  margin-block: 2.5rem;
+  border-block-start: 1px solid var(--color-rule);
+  padding-block-start: 1.5rem;
+}
