@@ -13,6 +13,14 @@
   line-height: 1.35;
 }
 
+.belonging-insight .article-copy > .belonging-pause:has(+ .belonging-pause) {
+  margin-bottom: 0;
+}
+
+.belonging-insight .article-copy > .belonging-pause + .belonging-pause {
+  margin-top: 0.85rem;
+}
+
 .participation-table {
   margin: 1.75rem 0 0.75rem;
   overflow-x: auto;
