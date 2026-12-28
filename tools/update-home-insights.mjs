@@ -17,7 +17,7 @@ async function updateHome(prefix, label, readLabel) {
   if (!latest) throw new Error(`No Insights cards found for ${prefix || 'English'}`);
 
   const [, url, title] = matchField(latest.card, /<h2[^>]*><a href="([^"]+)">([^<]+)<\/a><\/h2>/, 'article link');
-  const [, image, alt] = matchField(latest.card, /<img src="([^"]+)" alt="([^"]*)"/, 'cover');
+  const cover = latest.card.match(/<img src="([^"]+)" alt="([^"]*)"/);
   const [, minutes] = matchField(latest.card, /<\/time>\s*·\s*(\d+) min/, 'reading time');
   const article = await readFile(join(url.slice(1), 'index.html'), 'utf8');
   const [, description] = matchField(article, /<meta name="description" content="([^"]+)"/, 'article description');
@@ -28,9 +28,11 @@ async function updateHome(prefix, label, readLabel) {
   if ([...html.matchAll(featured)].length !== 1) throw new Error(`Expected one featured card in ${home}`);
 
   const updated = html.replace(featured, card => card
+    .replace(/(<a class="insights-materials__featured-image")(?: hidden)?/, (_, opening) => cover ? opening : `${opening} hidden`)
+    .replace(/(<div class="insights-materials__featured-copy")(?: style="grid-column: 1 \/ -1")?/, (_, opening) => cover ? opening : `${opening} style="grid-column: 1 / -1"`)
     .replaceAll(/href="[^"]+"/g, () => `href="${url}"`)
     .replace(/aria-label="[^"]*"/, () => `aria-label="${readLabel} ${title.replaceAll('"', '&quot;')}"`)
-    .replace(/<img src="[^"]*" alt="[^"]*"/, () => `<img src="${image}" alt="${alt}"`)
+    .replace(/<img src="[^"]*" alt="[^"]*"/, (original) => cover ? `<img src="${cover[1]}" alt="${cover[2]}"` : original)
     .replace(/(<p class="insights-materials__eyebrow">)[^<]+/, (_, opening) => `${opening}${label(minutes)}`)
     .replace(/(<h3><a[^>]*>)[^<]+/, (_, opening) => opening + title)
     .replace(/<p>[^<]*<\/p>/, () => `<p>${/[.!?]$/.test(description) ? description : description + '.'}</p>`));
